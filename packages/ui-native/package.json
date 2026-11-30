@@ -23,7 +23,7 @@
     "@react-native/jest-preset": "0.88.1",
     "@testing-library/react-native": "14.1.0",
     "@types/jest": "29.5.14",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "eslint": "catalog:",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",

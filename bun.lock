@@ -61,7 +61,7 @@
       "devDependencies": {
         "@tailwindcss/postcss": "4.3.4",
         "@types/node": "26.6.6",
-        "@types/react": "19.3.0",
+        "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "eslint": "catalog:",
         "eslint-config-next": "16.4.6",
@@ -87,7 +87,7 @@
         "@react-native/jest-preset": "0.88.1",
         "@testing-library/react-native": "14.1.0",
         "@types/jest": "29.5.14",
-        "@types/react": "19.3.0",
+        "@types/react": "19.3.3",
         "babel-preset-expo": "58.0.25",
         "eslint": "catalog:",
         "eslint-config-expo": "58.0.4",
@@ -117,7 +117,7 @@
         "@storybook/react-vite": "10.6.7",
         "@testing-library/react": "16.3.3",
         "@testing-library/user-event": "14.6.12",
-        "@types/react": "19.3.0",
+        "@types/react": "19.3.3",
         "axe-core": "4.14.1",
         "eslint": "catalog:",
         "eslint-plugin-react": "7.37.5",
@@ -149,7 +149,7 @@
         "@react-native/jest-preset": "0.88.1",
         "@testing-library/react-native": "14.1.0",
         "@types/jest": "29.5.14",
-        "@types/react": "19.3.0",
+        "@types/react": "19.3.3",
         "eslint": "catalog:",
         "eslint-plugin-react": "7.37.5",
         "eslint-plugin-react-hooks": "7.1.1",
@@ -1155,7 +1155,7 @@
 
     "@types/range-parser": ["@types/range-parser@1.2.7", "", {}, "sha512-hKormJbkJqzQGhziax5PItDUTMAM9uE2XXQmM37dyd4hVM+5aVl7oVxMVUiVQn2oCQFN/LKCZdvSM0pFRqbSmQ=="],
 
-    "@types/react": ["@types/react@19.3.0", "", { "dependencies": { "csstype": "^3.2.2" } }, "sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg=="],
+    "@types/react": ["@types/react@19.3.3", "", { "dependencies": { "csstype": "^3.2.2" } }, "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog=="],
 
     "@types/react-dom": ["@types/react-dom@19.3.0", "", { "peerDependencies": { "@types/react": "^19.3.0" } }, "sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q=="],
 
